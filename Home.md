@@ -1,1 +1,3 @@
-Welcome to the CircuitTrainer wiki!
+Circuit Trainer
+===
+Wiki pages for developing the app
